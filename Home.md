@@ -6,9 +6,9 @@ Hermes is a software application used to help investors make snap decisions on t
 
 ## Team Members
 
-Daniel, Oliver
-Hobson, Erik
-Kagume, Cady
-Simpson, Eric
+Daniel, Oliver | 
+Hobson, Erik | 
+Kagume, Cady | 
+Simpson, Eric | 
 
 
